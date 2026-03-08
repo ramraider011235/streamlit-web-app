@@ -5,6 +5,7 @@ The app integrates real-time market data, machine learning models, statistical f
 quantitative portfolio optimization, and AI chatbots into a single, unified dashboard.
 
 > Live application hosted privately. Public placeholder repo — see below for full feature documentation.
+> To visit the live website please use the app URL: https://advisor-app.streamlit.app/
 
 ---
 
